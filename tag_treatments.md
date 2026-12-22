@@ -62,6 +62,8 @@ The plan was a measuring stick: a strip of Nan's tree, a line of pencil marks, a
 
 ## 5. Provenance caption, Goldsworthy form (recommended for the back)
 
+Inspired by Andy Goldsworthy, see [Grass Laid on a Gravestone](https://andygoldsworthystudio.com/grass-laid-on-a-gravestone/).
+
 Written in the terse, line-by-line manner of Goldsworthy's captions: each source gets a line, and the place and date close the caption.
 
 > **Princess Chest with Mirror**
