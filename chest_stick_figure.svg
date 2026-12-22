@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#ffffff"/>
+  <g fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- mirror frame, standing at the back of the lid -->
+    <rect x="200" y="50" width="80" height="190"/>
+    <rect x="216" y="66" width="48" height="158"/>
+    <!-- chest body -->
+    <rect x="120" y="250" width="180" height="90"/>
+    <!-- lid -->
+    <rect x="108" y="232" width="204" height="22"/>
+    <!-- stick-figure princess standing in front -->
+    <circle cx="70" cy="190" r="16"/>
+    <path d="M 70 206 L 70 262"/>
+    <path d="M 70 222 L 50 246"/>
+    <path d="M 70 222 L 90 246"/>
+    <path d="M 70 262 L 56 300"/>
+    <path d="M 70 262 L 84 300"/>
+  </g>
+</svg>
